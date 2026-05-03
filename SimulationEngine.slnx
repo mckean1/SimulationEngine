@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SimulationEngine.Client/SimulationEngine.Client.csproj" />
+  <Project Path="SimulationEngine.Domain/SimulationEngine.Domain.csproj" />
+</Solution>
